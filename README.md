@@ -2,6 +2,8 @@
 
 Shared IFC compliance checker platform — upload a building model, run automated checks, view results in 3D.
 
+Try it out here: https://ifcore-platform.tralala798.workers.dev/projects
+
 > **Want to deploy your own?** See **[docs/DEPLOY-YOUR-OWN.md](docs/DEPLOY-YOUR-OWN.md)** — step-by-step guide with AI-assisted setup prompts, feature ideas, and Agent Skills integration.
 
 ## Architecture
